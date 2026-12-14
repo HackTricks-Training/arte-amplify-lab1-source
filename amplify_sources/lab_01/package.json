@@ -1,0 +1,11 @@
+{
+  "name": "arte-amplify-lab-1-build-hook",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "3.1189.0"
+  }
+}
