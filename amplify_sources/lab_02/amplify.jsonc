@@ -1,8 +1,0 @@
-{
-  "name": "arte-amplify-ssr-lab-2",
-  "deploy": {
-    "install": "npm install",
-    "build": "npx @aws-amplifygen3/adapter-nextjs",
-    "output_directory": ".amplify"
-  }
-}
